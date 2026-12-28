@@ -1,7 +1,7 @@
 .model small 
 .stack 100h 
 .data 
-msg db "Hello abdullah$"
+msg db "Hello Sadia$"
 .code 
 
 main proc 
